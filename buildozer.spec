@@ -5,7 +5,7 @@ package.domain = org.audiodl
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3,kivy==2.3.0,requests,urllib3,charset-normalizer,idna,certifi,pyjnius,android
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0,requests,urllib3,charset-normalizer,idna,certifi,pyjnius,android
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,POST_NOTIFICATIONS
